@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Tempo — Speed Reader","version":"1.0.0","description":"Read PDF and EPUB books offline with adjustable pacing and focus guides.","action":{"default_title":"Open Tempo"},"background":{"service_worker":"open.js"}}
